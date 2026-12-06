@@ -79,8 +79,8 @@ modules:
       - type: file
         only-arches: [x86_64]
         dest-filename: super-productivity.deb
-        url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-amd64.deb
-        sha256: 8f2ad4ed4f78148e2b79115d1184b75b4f110c2b3e4e6f000c160422f5d29be4
+        url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-amd64.deb
+        sha256: f01cac8cca0a8bd4159bb1ed70c4df49a1c8c40de52c1afaf4f268e4fb9fdada
         x-checker-data:
           type: json
           url: https://api.github.com/repos/johannesjo/super-productivity/releases/latest
