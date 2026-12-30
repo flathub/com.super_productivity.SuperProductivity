@@ -99,6 +99,16 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="v21.0.0" date="2026-12-30">
+      <description>
+        <ul>
+          <li>Nest subtasks up to three levels deep.</li>
+          <li>Switch to a calendar-style week view in Schedule. Drag to set the length of a new time block.</li>
+          <li>If a timer is running on another device, choose Continue here to pick it up on this one.</li>
+          <li>Log tracked work sessions to Google Calendar. You can also add tasks with a planned date but no time as all-day events.</li>
+        </ul>
+      </description>
+    </release>
     <release version="v20.4.0" date="2026-12-18">
       <description>
         <ul>
